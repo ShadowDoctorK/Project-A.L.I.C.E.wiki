@@ -53,4 +53,4 @@ The First thing you'll want to do is decide between Voice Macro or Voice Attack.
 
 2. In the file explorer window the opens select the file you want to load your keybind from when your playing the game. This only has to be done once or when you want to change your target binds file.
 
-3. For setting up your keybinds and the rules on how they work please see the guide on Keybinds.
+3. For setting up your keybinds and the rules on how they work please see the guide on [Keybind Configuration](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration).
