@@ -1,5 +1,9 @@
 # Quick Start Guide
 
+There are two steps to this guide
+1. Installation
+2. Keybind Configuration
+
 ## Step One: Installation
 
 While following this quick start guide please note that there are alternative ways to configure your setup which will be covered in those areas. This guide is meant to jump start commanders who are doing a normal "out of the box" install.
