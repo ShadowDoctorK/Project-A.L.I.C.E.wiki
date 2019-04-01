@@ -1,5 +1,5 @@
 ### Event Information
-This event is triggered when you kill a wanted target and claim the bounty.
+**[Game Event]** This event is triggered when you kill a wanted target and claim the bounty.
 
 ### Event Trigger & Variables
 Create a command named "EVENT - Bounty" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
