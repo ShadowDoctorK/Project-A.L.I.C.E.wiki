@@ -7,3 +7,7 @@ Create a command named "EVENT - CollectCargo" for the Project A.L.I.C.E plug-in 
 The following variables are populated for use:
   * `CollectCargo_Name` The name of the collected cargo.
   * `CollectCargo_Stolen` True or False telling you if the cargo is marked as stolen.
+
+### Journal Entry Example
+
+`{ "timestamp":"2018-10-14T05:29:24Z", "event":"CollectCargo", "Type":"ancientcasket", "Type_Localised":"Ancient Casket", "Stolen":false }`
