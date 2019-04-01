@@ -1,5 +1,5 @@
 ### Event Information
-This event is triggered when you collect cargo.
+**[Game Event]** This event is triggered when you collect cargo.
 
 ### Event Trigger & Variables
 Create a command named "EVENT - CollectCargo" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
