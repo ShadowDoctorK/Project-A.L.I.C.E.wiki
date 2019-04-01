@@ -10,4 +10,4 @@ The following variables are populated for use:
 
 ### Journal Entry Example
 
-`{ "timestamp":"2019-03-30T23:14:46Z", "event":"Commander", "FID":"F1122138", "Name":"Shadow Doctor K" }`
+`{ "timestamp":"2019-03-30T23:14:46Z", "event":"Commander", "FID":"F0000000", "Name":"Shadow Doctor K" }`
