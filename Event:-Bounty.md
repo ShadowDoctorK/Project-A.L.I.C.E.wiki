@@ -10,3 +10,7 @@ The following variables are populated for use:
   * `Bounty_Shared` The amount in credits shared with your NPC Crew.
   * `Bounty_Vehicle` The vehicle type. Skimmer or Ship.
   * `Bounty_Reward` The amount in credits rewarded.
+
+### Journal Entry Example
+
+`{ "timestamp":"2018-10-12T00:02:53Z", "event":"Bounty", "Rewards":[ { "Faction":"BD+06 5034 Bridge Commodities", "Reward":55800 }, { "Faction":"Cavalry Command of Yuma", "Reward":65260 }, { "Faction":"Revolutionary Lalande 43492 Labour", "Reward":74160 }, { "Faction":"LHS 480 Crimson Natural Group", "Reward":69840 } ], "Target":"python", "TotalReward":265060, "VictimFaction":"Nankul General Holdings", "SharedWithOthers":1 }`
