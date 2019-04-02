@@ -6,7 +6,7 @@ Create a command named "EVENT - Docked" for the Project A.L.I.C.E plug-in to tri
 
 The following variables are populated for use:
   * `Docked_Station` The name of the station.
-  * `Docked_Type` The station type (Bernel, Outpost ect...).
+  * `Docked_Type` The station type (Bernal, Outpost ect...).
   * `Docked_System` The name of the system the station is located in.
   * `Docked_Address` The system's address.
   * `Docked_Market` The stations market ID.
