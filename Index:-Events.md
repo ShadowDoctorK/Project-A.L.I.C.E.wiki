@@ -11,3 +11,4 @@
   * [CrewFire](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-CrewFire)
   * [CrewHire](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-CrewHire)
   * [Docked](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Docked)
+  * [DockingTimeout](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-DockingTimeout)
