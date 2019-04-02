@@ -1,5 +1,5 @@
 # Overview
-The following hopefully doesn't sound too complicated. The keybinds were done the way they were to allow the most flexibility for users to easy configure the project with their game how they need while giving full access to those keybinds for building custom commands. The purpose of this guide is to help you better understand how keybinds work in the project.
+The following hopefully doesn't sound too complicated. The keybinds were done the way they were to allow the most flexibility for users to easily configure the project with their game while giving full access to those keybinds for building custom commands. The purpose of this guide is to help you better understand how keybinds work in the project.
 
 # Keybinds
 
