@@ -1,3 +1,5 @@
+[Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
+
 ### Event Information
 **[Game Event]** This event is triggered when you kill a wanted target and claim the bounty.
 
