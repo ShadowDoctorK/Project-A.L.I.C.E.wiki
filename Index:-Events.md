@@ -1,4 +1,17 @@
-## Custom A.L.I.C.E Generated Events
+# Introduction
+Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack. They both are populated with variables from the plug-in for players to use in building their own commands. All the data populated in the platforms are sent as text variables. 
+
+### Voice Macro
+When using the variables outlined in the event's wiki page you will have to add "**_g**" to the end of each variable in Voice Macro. This indicates that the variable is a global variable which may be used across all profiles. 
+
+Example: `LoadGame_Commander` would be written `LoadGame_Commander_g`
+
+### Voice Attack
+All of the variables may be used as written in the event's wiki page.
+
+# Event Index
+
+### Custom A.L.I.C.E Generated Events
   * [AliceOnline](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-AliceOnline)
 
 ## Standard Game Events
