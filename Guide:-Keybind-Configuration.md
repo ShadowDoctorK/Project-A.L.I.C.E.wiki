@@ -3,6 +3,13 @@ The following hopefully doesn't sound too complicated. The keybinds were done th
 
 # Keybinds
 
+Table of Contents:
+   1. File Locations
+   2. A.L.I.C.E Profile.3.0.binds
+   3. Targeting Binds Files
+   4. Keybind Usage & Structure
+   5. Interfacing With Elite
+
 ## File Locations
 By Default the binds files are located at **C:\Users\ YOURUSERNAME \AppData\Local\Frontier Developments\Elite Dangerous\Options\Bindings**
 
@@ -21,14 +28,14 @@ You can see which file is being targeted when you start Project A.L.I.C.E. It wi
 
 Use the **Select Keybinds File** button to open the file explorer window showing your binds files. Select the file you want to load controls from when your playing the game. This only has to be done once or when you want to change your target binds file. It is important that the controls your using in game and the file the project is loading controls from are the same or things most likely wont work correctly.
 
-## Keybind Useage & Structure
+## Keybind Usage & Structure
 ![](https://i.ibb.co/BNm6mcR/ED-Controls.png)
 
 ### User & ALICE Controls
 Keybinds have been broken down in to two types. You have **USER** Controls and **ALICE** Controls. Currently Project A.L.I.C.E will only use **KEYBOARD** binds only to interface with the game. We'll be using the picture above for all the examples as we go.
 
 Project A.L.I.C.E considers User Controls all the controls in the left column and ALICE Controls all the controls in the right column. "Cycle Next Fire Group" has two controls, **N** and **R CTRL + N**, **N** being the User Control and 
- **R CRTL + N** being the ALICE Control. In reality the player has the ability to use either of those controls in game. We are only defining them like this to relay the way the project views the controls for use.
+ **R CTRL + N** being the ALICE Control. In reality the player has the ability to use either of those controls in game. We are only defining them like this to relay the way the project views the controls for use.
 
 ### Loading Keybinds
 When loading the binds file Project A.L.I.C.E will try and load controls from the right column (ALICE Controls). If no binds are found or the binds aren't supported Project A.L.I.C.E will attempt to load the left column (User Controls). If the project loads User Controls because ALICE Controls were not found you will get a warning message in the log informing you know that the project is sharing your controls to maintain functionality. 
@@ -43,3 +50,6 @@ If no valid controls are found in both the ALICE Controls and the User Controls 
 You are free to use any keyboard combination you want for Project A.L.I.C.E. The only limitation is that you can only use a max of 4 keys in a single control. I.E. Left Shift + Left Alt + Left Control + H
 
 You are also free to change keybinds in the middle of the game. Project A.L.I.C.E will dynamically load any changes detected and update the new controls for use on the fly. You do not need to restart the game or Project A.L.I.C.E to have these take effect.
+
+## Interfacing With Elite
+As of right now the plug-in does not send keypress information directly to the game client. When Project A.L.I.C.E is loaded it will process the keybinds as described above. When it does this it populates the virtual keys as variables in the platform that started the project, ie. Voice Macro or Voice Attack. Both platforms have commands for each control that is used from your binds files. When one of the controls need to be activated the command in the platform is activated. This serves two purposes by design. One it allows for full transparency for what is being passed to the game. Two it allows commanders the ability to configure their own commands using the reconfigured commands.
