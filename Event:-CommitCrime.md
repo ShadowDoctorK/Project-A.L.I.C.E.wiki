@@ -1,3 +1,5 @@
+[Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
+
 ### Event Information
 **[Game Event]** This event is triggered for after committing one of the various offences you can be charged with.
 
