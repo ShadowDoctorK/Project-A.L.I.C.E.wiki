@@ -30,3 +30,6 @@ All of the variables may be used as written in the event's wiki page.
   * [CrewHire](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-CrewHire)
   * [Docked](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Docked)
   * [DockingTimeout](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-DockingTimeout)
+  * [LoadGame](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-LoadGame)
+  * [ReceiveText](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-ReceiveText)
+  * [StartJump](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-StartJump)
