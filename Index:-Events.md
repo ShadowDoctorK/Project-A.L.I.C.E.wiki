@@ -13,6 +13,8 @@ All of the variables may be used as written in the event's wiki page.
 
 ### Custom A.L.I.C.E Generated Events
   * [AliceOnline](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-AliceOnline)
+  * [Assault](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Assault)
+  * [BlockAirlock](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-BlockAirlock)
 
 ### Standard Game Events
   * [Bounty](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Bounty)
