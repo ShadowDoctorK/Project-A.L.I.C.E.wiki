@@ -5,6 +5,7 @@
 Create a command named "EVENT - CommunityGoal" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
 
 The following variables are populated for use:
+
    No Variables Yet! Be Patient...
 
 ### Journal Entry Example
