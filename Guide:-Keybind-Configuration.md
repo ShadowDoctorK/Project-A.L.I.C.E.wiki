@@ -27,7 +27,7 @@ Use the **Select Keybinds File** button to open the file explorer window showing
 ### User & ALICE Controls
 Keybinds have been broken down in to two types. You have **USER** Controls and **ALICE** Controls. Currently Project A.L.I.C.E will only use **KEYBOARD** binds only to interface with the game. We'll be using the picture above for all the examples as we go.
 
-Project A.L.I.C.E considers User Controls all the controls in the left column and ALICE Controls all the controls in the right column. "Cycle Next Fire Group" has two controls, **N** and **R CRTL + N**, **N** being the User Control and 
+Project A.L.I.C.E considers User Controls all the controls in the left column and ALICE Controls all the controls in the right column. "Cycle Next Fire Group" has two controls, **N** and **R CTRL + N**, **N** being the User Control and 
  **R CRTL + N** being the ALICE Control. In reality the player has the ability to use either of those controls in game. We are only defining them like this to relay the way the project views the controls for use.
 
 ### Loading Keybinds
