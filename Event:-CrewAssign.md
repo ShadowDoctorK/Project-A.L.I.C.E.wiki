@@ -1,3 +1,5 @@
+[Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
+
 ### Event Information
 **[Game Event]** This event is triggered when placing a NPC crew member on "Active Duty" (On Ship) or "On Shore Leave" (Off Ship).
 
