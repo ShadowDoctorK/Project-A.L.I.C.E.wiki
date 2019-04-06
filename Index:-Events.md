@@ -1,5 +1,16 @@
-# Introduction
-Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack. They both are populated with variables from the plug-in for players to use in building their own commands. All the data populated in the platforms are sent as text variables. 
+# Overview
+Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack. They both are populated with variables from the plug-in for players to use in building their own commands. All the data populated in the platforms are sent as text variables. The following index and instructions will help you use those variables.
+
+# Events
+
+Table of Contents:
+
+   1. Platform's & Variable Formats
+   2. [Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#event-index)
+      * [Custom A.L.I.C.E Generated Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#custom-alice-generated-events)
+      * [Standard Game Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#standard-game-events)
+
+# Platform's & Variable Formats
 
 ### Voice Macro
 When using the variables outlined in the event's wiki page you will have to add "**_g**" to the end of each variable in Voice Macro. This indicates that the variable is a global variable which may be used across all profiles. 
