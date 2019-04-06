@@ -4,11 +4,11 @@ The following hopefully doesn't sound too complicated. The keybinds were done th
 # Keybinds
 
 Table of Contents:
-   1. File Locations
-   2. A.L.I.C.E Profile.3.0.binds
-   3. Targeting Binds Files
-   4. Keybind Usage & Structure
-   5. Interfacing With Elite
+   1. [File Locations](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#file-locations)
+   2. [A.L.I.C.E Profile.3.0.binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#alice-profile30binds)
+   3. [Targeting Binds Files](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#targeting-binds-files)
+   4. [Keybind Usage & Structure](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#keybind-usage--structure)
+   5. [Interfacing With Elite](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#interfacing-with-elite)
 
 ## File Locations
 By Default the binds files are located at **C:\Users\ YOURUSERNAME \AppData\Local\Frontier Developments\Elite Dangerous\Options\Bindings**
