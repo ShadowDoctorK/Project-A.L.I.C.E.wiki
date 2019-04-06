@@ -5,7 +5,7 @@ Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack.
 
 Table of Contents:
 
-   1. Platform's & Variable Formats
+   1. [Platform's & Variable Formats](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#platforms--variable-formats)
    2. [Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#event-index)
       * [Custom A.L.I.C.E Generated Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#custom-alice-generated-events)
       * [Standard Game Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#standard-game-events)
