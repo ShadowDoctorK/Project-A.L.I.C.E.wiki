@@ -17,8 +17,14 @@ When using the variables outlined in the event's wiki page you will have to add 
 
 Example: `LoadGame_Commander` would be written `LoadGame_Commander_g`
 
+Fortunately Voice Macro has the ability for you to search profile variables. Event Variable Macros like the one below have been added to map out the variables populated by the plugin. Anywhere there is a green entry field in Voice Macro you will be able to use the Global Variable menu or the Variable Search menu to browse a list of variables while building commands.
+
+`**NOT ALL VARIABLE MACROS ARE CURRENTLY IN THE PROFILE... THERE ARE A LOT OF THEM AND THEY ARE BEING ADDED GRADUALLY.**`
+
+![](https://i.ibb.co/myXvTf5/Variables-Loadout.png)
+
 ### Voice Attack
-All of the variables may be used as written in the event's wiki page.
+All of the variables may be used as written in the event's wiki page. Unfortunately Voice Attack does not have a variable feature like Voice Macro does as explained above. This means you will have to type in all the variables you wish to use. 
 
 # Event Index
 
