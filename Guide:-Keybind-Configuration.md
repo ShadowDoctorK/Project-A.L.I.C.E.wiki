@@ -8,6 +8,9 @@ Table of Contents:
    2. [A.L.I.C.E Profile.3.0.binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#alice-profile30binds)
    3. [Targeting Binds Files](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#targeting-binds-files)
    4. [Keybind Usage & Structure](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#keybind-usage--structure)
+      * [User & ALICE Controls](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#user--alice-controls)
+      * [Loading Keybinds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#loading-keybinds)
+      * [Changing or Setting Keybinds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#changing-or-setting-keybinds)
    5. [Interfacing With Elite](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#interfacing-with-elite)
 
 ## File Locations
