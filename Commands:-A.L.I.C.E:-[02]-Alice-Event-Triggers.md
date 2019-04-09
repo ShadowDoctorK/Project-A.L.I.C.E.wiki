@@ -10,6 +10,8 @@ Alice Event Triggers is a group of commands that will execute when the plugin de
 
 ### Table of Contents:
 
+   1. [Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B02%5D-Alice-Event-Triggers#command-list)
+
 # Command List
 
    * [`EVENT - AliceOnline`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-AliceOnline)
