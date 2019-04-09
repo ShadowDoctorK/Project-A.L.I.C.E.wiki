@@ -3,7 +3,10 @@ The following hopefully doesn't sound too complicated. The keybinds were done th
 
 # Keybinds
 
-Table of Contents:
+### References
+[Profile Category: A.L.I.C.E: [01] Keybinds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds)
+
+### Table of Contents:
    1. [File Locations](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#file-locations)
    2. [A.L.I.C.E Profile.3.0.binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#alice-profile30binds)
    3. [Targeting Binds Files](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#targeting-binds-files)
@@ -55,4 +58,4 @@ You are free to use any keyboard combination you want for Project A.L.I.C.E. The
 You are also free to change keybinds in the middle of the game. Project A.L.I.C.E will dynamically load any changes detected and update the new controls for use on the fly. You do not need to restart the game or Project A.L.I.C.E to have these take effect.
 
 ## Interfacing With Elite
-As of right now the plug-in does not send keypress information directly to the game client. When Project A.L.I.C.E is loaded it will process the keybinds as described above. When it does this it populates the virtual keys as variables in the platform that started the project, ie. Voice Macro or Voice Attack. Both platforms have commands for each control that is used from your binds files. When one of the controls need to be activated the command in the platform is activated. This serves two purposes by design. One it allows for full transparency for what is being passed to the game. Two it allows commanders the ability to configure their own commands using the reconfigured commands.
+As of right now the plug-in does not send keypress information directly to the game client. When Project A.L.I.C.E is loaded it will process the keybinds as described above. When it does this it populates the virtual keys as variables in the platform that started the project, ie. Voice Macro or Voice Attack. Both platforms have [Keybind Commands](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds) for each control that is used from your binds files. When one of the controls needs to be activated the command in the platform is activated. This serves two purposes by design. One it allows for full transparency for what is being passed to the game, and two it allows commanders the ability to build their own custom commands with out the need to manage the controls from the game.
