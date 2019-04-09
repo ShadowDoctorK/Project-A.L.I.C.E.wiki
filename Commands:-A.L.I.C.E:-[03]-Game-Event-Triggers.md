@@ -9,7 +9,7 @@ Game Event Triggers are a group of commands that will execute when the plugin ha
 
 ### Table of Contents:
 
-   1. Command List
+   1. [Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B03%5D-Game-Event-Triggers#command-list)
 
 # Command List
 
