@@ -1,6 +1,6 @@
-# Quick Start Guide
+# Overview
 
-There are two steps to this guide
+### Table of Contents:
    1. [Installation](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Quick-Start-&-Installation#step-one-installation)
       * [Voice Macro](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Quick-Start-&-Installation#voice-macro)
       * [Voice Attack](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Quick-Start-&-Installation#voice-attack)
