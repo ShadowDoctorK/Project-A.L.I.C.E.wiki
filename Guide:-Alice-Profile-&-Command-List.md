@@ -2,6 +2,9 @@
 
 `UNDER CONSTRUCTION`
 
+### Table of Contents:
+   1. Profile Categories
+
 # Profile Categories
 
    * [A.L.I.C.E: [00] Keypress Tracking](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B00%5D-Keypress-Tracking)
