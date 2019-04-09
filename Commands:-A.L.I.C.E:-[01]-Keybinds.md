@@ -4,7 +4,20 @@ Keybind commands are provided for use in custom commands and are also used by th
 The Command List below is divided and named after the groups found in game under the "Controls" section. Furthermore each keybind is named after the control as seen in game with the spaces replaced by underscores.
 
 ### Table of Contents:
-   1. Command List
+   1. [Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#command-list)
+      * [Flight Rotation](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#flight-rotation)
+      * [Flight Thrust](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#flight-thrust)
+      * [Flight Throttle](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#flight-throttle)
+      * [Flight Miscellaneous](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#flight-miscellaneous)
+      * [Targeting](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#targeting)
+      * [Weapons](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#weapons)
+      * [Cooling](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#cooling)
+      * [Miscellaneous](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#miscellaneous)
+      * [Mode Switches](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#mode-switches)
+      * [Interface Mode](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#interface-mode)
+      * [Driving Miscellaneous](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#driving-miscellaneous)
+      * [Fighter Orders](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#fighter-orders)
+      * [Full Spectrum System Scanner](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#full-spectrum-system-scanner)
 
 # Command List
 
