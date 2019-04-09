@@ -8,4 +8,4 @@ Obviously this is a pretty naked homepage for Project A.L.I.C.E. wiki... The ent
 1. [Quick Start & Installation](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Quick-Start-&-Installation)
 2. [Keybind & Control Configuration](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration)
 3. [Synthesizer & Text To Speech Voices](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Synthesizer-&-Text-To-Speech-Voices)
-4. [Custom Commands](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Custom-Commands)
+4. [Alice Profile & Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Alice-Profile-&-Command-List)
