@@ -8,7 +8,7 @@ Table of Contents:
    1. [Platform's & Variable Formats](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#platforms--variable-formats)
    2. [Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#event-index)
       * [Custom A.L.I.C.E Generated Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#custom-alice-generated-events)
-      * [Standard Game Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#standard-game-events)
+      * [Standard Game Generated Events](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#standard-game-generated-events)
 
 # Platform's & Variable Formats
 
@@ -36,7 +36,7 @@ All of the variables may be used as written in the event's wiki page. Unfortunat
   * [BlockAirlock](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-BlockAirlock)
   * [BlockLandingPad](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-BlockLandingPad)
 
-### Standard Game Events
+### Standard Game Generated Events
   * [Bounty](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Bounty)
   * [Commander](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Commander)
   * [CollectCargo](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-CollectCargo)
