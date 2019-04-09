@@ -3,6 +3,9 @@ Keybind commands are provided for use in custom commands and are also used by th
 
 The Command List below is divided and named after the groups found in game under the "Controls" section. Furthermore each keybind is named after the control as seen in game with the spaces replaced by underscores.
 
+### References
+[Keybind Configurations](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration)
+
 ### Table of Contents:
    1. [Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#command-list)
       * [Flight Rotation](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Commands:-A.L.I.C.E:-%5B01%5D-Keybinds#flight-rotation)
