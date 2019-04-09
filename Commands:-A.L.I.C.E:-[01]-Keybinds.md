@@ -63,3 +63,85 @@ The Command List below is divided and named after the groups found in game under
    * `(A.L.I.C.E) Keybind: Select_Wingmans_Target`
    * `(A.L.I.C.E) Keybind: Target_Next_System_In_Route`
    * `(A.L.I.C.E) Keybind: Wingman_Nav-Lock`
+
+### Weapons
+   * `(A.L.I.C.E) Keybind: Cycle_Next_Fire_Group`
+   * `(A.L.I.C.E) Keybind: Cycle_Previous_Fire_Group`
+   * `(A.L.I.C.E) Keybind: Deploy_Hardpoints`
+   * `(A.L.I.C.E) Keybind: Primary_Fire`
+   * `(A.L.I.C.E) Keybind: Primary_Fire_Press`
+   * `(A.L.I.C.E) Keybind: Primary_Fire_Release`
+   * `(A.L.I.C.E) Keybind: Secondary_Fire`
+   * `(A.L.I.C.E) Keybind: Secondary_Fire_Press`
+   * `(A.L.I.C.E) Keybind: Secondary_Fire_Release`
+
+### Cooling
+   * `(A.L.I.C.E) Keybind: Deploy_Heat_Sink`
+   * `(A.L.I.C.E) Keybind: Silent_Running`
+
+### Miscellaneous
+   * `(A.L.I.C.E) Keybind: Balance_Power_Distribution`
+   * `(A.L.I.C.E) Keybind: Cargo_Scoop`
+   * `(A.L.I.C.E) Keybind: Charge_ECM`
+   * `(A.L.I.C.E) Keybind: Decrease_Sensor_Zoom`
+   * `(A.L.I.C.E) Keybind: Divert_Power_To_Engines`
+   * `(A.L.I.C.E) Keybind: Divert_Power_To_Systems`
+   * `(A.L.I.C.E) Keybind: Divert_Power_To_Weapons`
+   * `(A.L.I.C.E) Keybind: Engine_Color`
+   * `(A.L.I.C.E) Keybind: Increase_Sensor_Zoom`
+   * `(A.L.I.C.E) Keybind: Jettison_All_Cargo`
+   * `(A.L.I.C.E) Keybind: Landing_Gear`
+   * `(A.L.I.C.E) Keybind: Night_Vision_Toggle`
+   * `(A.L.I.C.E) Keybind: Reset_HMD_Orientation`
+   * `(A.L.I.C.E) Keybind: Ship_Lights`
+   * `(A.L.I.C.E) Keybind: Use_Chaff_Launcher`
+   * `(A.L.I.C.E) Keybind: Use_Shield_Cell`
+   * `(A.L.I.C.E) Keybind: Weapon_Color`
+
+### Mode Switches
+   * `(A.L.I.C.E) Keybind: Comms_Panel`
+   * `(A.L.I.C.E) Keybind: Friends_Menu`
+   * `(A.L.I.C.E) Keybind: Game_Menu`
+   * `(A.L.I.C.E) Keybind: Open_Galaxy_Map`
+   * `(A.L.I.C.E) Keybind: Open_System_Map`
+   * `(A.L.I.C.E) Keybind: Quick_Comms`
+   * `(A.L.I.C.E) Keybind: Role_Panel`
+   * `(A.L.I.C.E) Keybind: Show_CQB_Score_Screen`
+   * `(A.L.I.C.E) Keybind: System_Panel`
+   * `(A.L.I.C.E) Keybind: Target_Panel`
+
+### Interface Mode
+   * `(A.L.I.C.E) Keybind: Cycle_Next_Page`
+   * `(A.L.I.C.E) Keybind: Cycle_Previous_Page`
+   * `(A.L.I.C.E) Keybind: Next_Panel_Tab`
+   * `(A.L.I.C.E) Keybind: Open_Discovery`
+   * `(A.L.I.C.E) Keybind: Previous_Panel_Tab`
+   * `(A.L.I.C.E) Keybind: Swtich_HUD_Mode`
+   * `(A.L.I.C.E) Keybind: UI_Back`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Down`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Down_Press`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Down_Release`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Left`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Right`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Select`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Up`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Up_Press`
+   * `(A.L.I.C.E) Keybind: UI_Panel_Up_Release`
+
+### Driving Miscellaneous
+   * `(A.L.I.C.E) Keybind: Recall_Dismiss_Ship`
+   * `(A.L.I.C.E) Keybind: SRV_Jettison_All_Cargo`
+
+### Fighter Orders
+   * `(A.L.I.C.E) Keybind: Attack_Target`
+   * `(A.L.I.C.E) Keybind: Defend`
+   * `(A.L.I.C.E) Keybind: Engage_At_Will`
+   * `(A.L.I.C.E) Keybind: Follow_Me`
+   * `(A.L.I.C.E) Keybind: Hold_Position`
+   * `(A.L.I.C.E) Keybind: Maintain_Formation`
+   * `(A.L.I.C.E) Keybind: Open_Orders`
+   * `(A.L.I.C.E) Keybind: Recall_Fighter`
+
+### Full Spectrum System Scanner
+   * `(A.L.I.C.E) Keybind: Enter_FSS_Mode`
+   * `(A.L.I.C.E) Keybind: Leave_FSS_Mode`
