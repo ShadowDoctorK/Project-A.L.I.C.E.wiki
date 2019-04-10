@@ -26,13 +26,16 @@ The _A.L.I.C.E Profile.3.0.binds_ file is provided so you have a blank template 
 
 
 ## Targeting Binds Files
-![](https://i.ibb.co/KxWFGW6/Select-Keybinds-File.png)
+
+[![](https://i.ibb.co/S36ywdp/Video-Cover-Targeting-Keybind-Files.png)](https://www.youtube.com/watch?v=BK5sKz_YFvg)
 
 You can see which file is being targeted when you start Project A.L.I.C.E. It will populate the target binds file in the log. 
 
 `(Example Log Entry) A.L.I.C.E: Targeting Keybinds File: Custom.3.0.binds`
 
 Use the **Select Keybinds File** button to open the file explorer window showing your binds files. Select the file you want to load controls from when your playing the game. This only has to be done once or when you want to change your target binds file. It is important that the controls your using in game and the file the project is loading controls from are the same or things most likely wont work correctly.
+
+![](https://i.ibb.co/KxWFGW6/Select-Keybinds-File.png)
 
 ## Keybind Usage & Structure
 ![](https://i.ibb.co/BNm6mcR/ED-Controls.png)
