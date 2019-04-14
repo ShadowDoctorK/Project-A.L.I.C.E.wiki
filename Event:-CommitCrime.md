@@ -1,7 +1,7 @@
 [Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
 
 ### Event Information
-**[Game Event]** This event is triggered for after committing one of the various offences you can be charged with.
+**[Game Event]** This event is triggered after committing any type of crime.
 
 ### Event Trigger & Variables
 Create a command named "EVENT - CommitCrime" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
