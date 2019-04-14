@@ -1,7 +1,7 @@
 [Return To Alice Profile & Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Alice-Profile-&-Command-List)
 
 # Overview
-Key-bind commands are used for custom commands, and by the plug in to interface with the game. They are automatically updated with the controls from the default [A.L.I.C.E Profile.3.0.binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#alice-profile30binds) or the [Player Defined Binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#targeting-binds-files) file depending on how you have your [Keybinds Configured.](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration)
+Key-bind commands are used for custom commands and by the plug in to interface with the game. They are automatically updated with the controls from the default [A.L.I.C.E Profile.3.0.binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#alice-profile30binds) or the [Player Defined Binds](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration#targeting-binds-files) file depending on how you have your [Keybinds Configured.](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Keybind-Configuration)
 
 The Command List below is divided into and named after the groups found in game under the "Controls" section. Each key-bind is named after the control as seen in game with the spaces replaced by underscores.
 
