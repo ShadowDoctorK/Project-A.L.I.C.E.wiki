@@ -1,5 +1,5 @@
 # Overview
-Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack. They both are populated with variables from the plug-in for players to use in building their own commands. All the data populated in the platforms are sent as text variables. The following index and instructions will help you use those variables.
+Currently Project A.L.I.C.E runs on two platforms, Voice Macro and Voice Attack. They are both populated with variables from the plug-in for players to use for building their own commands. All the data populated in these platforms are sent as text variables. The following index and instructions will help you use those variables.
 
 # Events
 
@@ -21,7 +21,7 @@ When using the variables outlined in the event's wiki page you will have to add 
 
 Example: `LoadGame_Commander` would be written `LoadGame_Commander_g`
 
-Fortunately Voice Macro has the ability for you to search profile variables. Event Variable Macros like the one below have been added to map out the variables populated by the plugin. Anywhere there is a green entry field in Voice Macro you will be able to use the Global Variable menu or the Variable Search menu to browse a list of variables while building commands.
+Voice Macro has the ability for you to search profile variables. Event Variable Macros like the one below have been added to map out the variables populated by the plugin. Anywhere there is a green entry field in Voice Macro you will be able to use the Global Variable menu or the Variable Search menu to browse a list of variables while building commands.
 
 `**NOT ALL VARIABLE MACROS ARE CURRENTLY IN THE PROFILE... THERE ARE A LOT OF THEM AND THEY ARE BEING ADDED GRADUALLY.**`
 
