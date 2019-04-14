@@ -1,7 +1,7 @@
 [Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
 
 ### Event Information
-**[Game Event]** This event is triggered when the Auto Field Maintenance Unit completes its repair cycle on a target ships module.
+**[Game Event]** This event is triggered when the Auto Field Maintenance Unit fully repairs a ship module.
 
 ### Event Trigger & Variables
 Create a command named "EVENT - AfmuRepairs" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
