@@ -1,7 +1,9 @@
 [Return To Alice Profile & Command List](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Guide:-Alice-Profile-&-Command-List)
 
 # Overview
-Game Event Triggers are a group of commands that will execute when the plugin has completed processing new events that are posted to the Journal Log. They allow players flexibility to respond to events happening in real time. User may link custom commands to these events and utilize the variables and plugin data that is populated to add their own personalized features to their profiles.
+Game Event Triggers are ALICE commands that are linked directly to a game event in the log. This events include things like Kill Warrant Scans, FSD jumps, or Discovered Objects. Users may link custom commands to these events, or chain them together to create an ALICE event.
+
+For Example, a user may program ALICE to read off the bounty value of a wanted ship. ALICE reads this information directly off the in game log when she sees it. In this case ALICE is responding directly to a single game log entry, and will do this for each new bounty entry that appears.
 
 ### References
 * [Index: Events - Overview](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events#overview)
