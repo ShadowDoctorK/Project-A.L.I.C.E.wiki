@@ -1,7 +1,7 @@
 [Return To Event Index](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Index:-Events)
 
 ### Event Information
-**[Game Event]** This event is triggered when loading into the game.
+**[Game Event]** This event is triggered when a player fails to dock with the station during the allotted time window.
 
 ### Event Trigger & Variables
 Create a command named "EVENT - DockingTimeout" for the Project A.L.I.C.E plug-in to trigger once the event is processed.
