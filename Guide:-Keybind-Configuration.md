@@ -27,7 +27,7 @@ The _A.L.I.C.E Profile.3.0.binds_ file is provided so you have a blank template 
 
 ## Targeting Binds Files
 
-[![](https://i.ibb.co/S36ywdp/Video-Cover-Targeting-Keybind-Files.png)](https://www.youtube.com/watch?v=BK5sKz_YFvg)
+[![](https://i.ibb.co/S36ywdp/Video-Cover-Targeting-Keybind-Files.png)](https://www.youtube.com/watch?v=gns21fcbFfU)
 
 You can see which file is being targeted when you start Project A.L.I.C.E. It will populate the target binds file in the log. 
 
