@@ -17,7 +17,7 @@ For example, there are no log entries in game that communicate when the user has
 # Command List
 
    * [`EVENT - AliceOnline`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-AliceOnline)
-   * [`EVENT - Assult`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Assault)
+   * [`EVENT - Assault`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-Assault)
    * [`EVENT - BlockAirlock`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-BlockAirlock)
    * [`EVENT - BlockLandingPad`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-BlockLandingPad)
    * `EVENT - DisobeyPolice`
