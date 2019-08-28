@@ -87,7 +87,6 @@ For Example, a user may program ALICE to read off the bounty value of a wanted s
    * `EVENT - Progress`
    * `EVENT - PVPKill`
    * `EVENT - Rank`
-   * `EVENT - ReceiveText`
    * [`EVENT - ReceiveText`](https://github.com/ShadowDoctorK/Project-A.L.I.C.E/wiki/Event:-ReceiveText)
    * `EVENT - RedeemVoucher`
    * `EVENT - RefuelAll`
